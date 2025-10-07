@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",                   // Modern JS target
+    "useDefineForClassFields": true,     // Recommended for Vite
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], 
+    "allowJs": false,                     // Only TypeScript files
+    "skipLibCheck": true,                 // Skip type checks for node_modules
+    "esModuleInterop": true,              
+    "allowSyntheticDefaultImports": true,
+    "strict": true,                       // Enables strict type-checking
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",                   // Vite uses ESM
+    "moduleResolution": "Node",           // Resolve modules like Node
+    "resolveJsonModule": true,            // Allows importing JSON files
+    "isolatedModules": true,              // Required for Vite
+    "noEmit": true,                       // Vite handles the output, no need to emit
+    "jsx": "react-jsx",
+    "ignoreDeprecations":"6.0"
+  },
+  "include": ["src"],                     // Include your source files
+  "exclude": ["node_modules", "dist"]     // Exclude build & dependencies
+}
